@@ -1,0 +1,21 @@
+{
+  "name": "hugotheme",
+  "displayName": "Hugouououo's Theme",
+  "description": "My personal VS Code color theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.146.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Hugouououo's Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Hugouououo's Theme-color-theme.json"
+      }
+    ]
+  }
+}
